@@ -2,3 +2,8 @@
 +.steamcontent.com
 +.steamserver.net
 +.steamcdn-a.akamaihd.net
++.windhub.cc
++.anyrouter.top
++.jianzhile.vip
++.aijws.com
++.welfare.0xpsyche.me
