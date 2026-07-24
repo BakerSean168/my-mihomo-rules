@@ -1,4 +1,3 @@
-+.muyuan.do
 +.steamcontent.com
 +.steamserver.net
 +.steamcdn-a.akamaihd.net
