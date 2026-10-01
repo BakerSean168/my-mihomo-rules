@@ -1,0 +1,14 @@
+apiVersion: pds/v1alpha1
+kind: Component
+metadata:
+  id: mihomo-rules
+  name: Mihomo Rules
+spec:
+  type: network-rule-set
+  domain: personal-config
+  lifecycle: active
+  repository:
+    url: https://github.com/BakerSean168/mihomo-rules.git
+    visibility: public
+  provides:
+    - pds://personal-config/config/mihomo-rules

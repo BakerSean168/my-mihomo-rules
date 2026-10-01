@@ -1,4 +1,4 @@
-# my-mihomo-rules
+# Mihomo Rules
 
 个人 Mihomo (Clash Meta) 代理规则集，通过 rule-provider 远程引用。
 
@@ -28,27 +28,27 @@ rule-anchor:
 rule-providers:
   my_direct:
     <<: *domain-text
-    url: "https://raw.githubusercontent.com/BakerSean168/my-mihomo-rules/main/direct.txt"
+    url: "https://raw.githubusercontent.com/BakerSean168/mihomo-rules/main/direct.txt"
     path: ./ruleset/my_direct.txt
 
   my_proxy:
     <<: *domain-text
-    url: "https://raw.githubusercontent.com/BakerSean168/my-mihomo-rules/main/proxy.txt"
+    url: "https://raw.githubusercontent.com/BakerSean168/mihomo-rules/main/proxy.txt"
     path: ./ruleset/my_proxy.txt
 
   my_ai:
     <<: *domain-text
-    url: "https://raw.githubusercontent.com/BakerSean168/my-mihomo-rules/main/ai.txt"
+    url: "https://raw.githubusercontent.com/BakerSean168/mihomo-rules/main/ai.txt"
     path: ./ruleset/my_ai.txt
 
   my_reject:
     <<: *domain-text
-    url: "https://raw.githubusercontent.com/BakerSean168/my-mihomo-rules/main/reject.txt"
+    url: "https://raw.githubusercontent.com/BakerSean168/mihomo-rules/main/reject.txt"
     path: ./ruleset/my_reject.txt
 
   my_game:
     <<: *domain-text
-    url: "https://raw.githubusercontent.com/BakerSean168/my-mihomo-rules/main/game.txt"
+    url: "https://raw.githubusercontent.com/BakerSean168/mihomo-rules/main/game.txt"
     path: ./ruleset/my_game.txt
 
 rules:
